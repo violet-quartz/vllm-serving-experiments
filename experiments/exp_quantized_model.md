@@ -2,6 +2,10 @@
 
 对比 Qwen2.5-7B-Instruct 在量化前后的性能、精度与显存占用。原始模型权重为 bf16，量化方式为 vLLM 的在线动态量化（online dynamic）fp8。
 
+实验环境：
+- GPU:  RTX 4090
+- Model: Qwen2.5-7B-Instruct
+
 ## 1 实验结论
 
 在 RTX 4090 上，使用 ShareGPT 压测性能与能耗、GSM8K 评测精度，fp8 相比 bf16 的表现如下：

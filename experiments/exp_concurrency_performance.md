@@ -1,5 +1,9 @@
 # 并发性能压测
 
+实验环境：
+- GPU:  RTX 4090
+- Model: Qwen2.5-7B-Instruct
+
 ## 1 实验结论
 
 在 RTX 4090 上部署 Qwen2.5-7B-Instruct，使用 ShareGPT 数据集，在并发 8/16/32/64/128 下压测，得到以下结论：
